@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservaciones | Hotel Maya Bay</title>
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<nav>
+        <a href="Index.html">Inicio</a>
+        <a href="Sobre Nosotros.html">Sobre Nosotros</a>
+        <a href="Habitaciones.html">Habitaciones</a>
+        <a href="Transporte.html">Transporte</a>
+        <a href="Reservación.html" >Reservar Ahora</a>
+</nav>
+
+<header class="banner-reservas">
+    <div class="overlay">
+        <h1>Reserva tu Estancia</h1>
+        <p>Completa el formulario y disfruta de una experiencia inolvidable.</p>
+    </div>
+</header>
+
+<section class="reserva-container">
+
+    <form class="form-reserva">
+
+        <h2>Información de la Reserva</h2>
+
+        <label>Nombre Completo</label>
+        <input type="text" placeholder="Ingresa tu nombre">
+
+        <label>Correo Electrónico</label>
+        <input type="email" placeholder="ejemplo@correo.com">
+
+        <label>Check-In</label>
+        <input type="date" id="checkin">
+
+        <label>Check-Out</label>
+        <input type="date" id="checkout">
+
+        <label>Tipo de Habitación</label>
+        <select>
+            <option>Habitación Estándar</option>
+            <option>Habitación Familiar</option>
+            <option>Suite Premium</option>
+        </select>
+
+        <label>Número de Huéspedes</label>
+        <input type="number" min="1" max="4">
+
+        <label>¿Desea transporte?</label>
+        <select id="transporte">
+        <option value="no">No</option>
+        <option value="si">Sí</option>
+        </select>
+
+        <div id="tipoTransporte" style="display:none;">
+
+        <label>Tipo de Traslado</label>
+
+        <select>
+        <option>Check-In (Aeropuerto → Hotel)</option>
+        <option>Check-Out (Hotel → Aeropuerto)</option>
+        <option>Check-In y Check-Out</option>
+        </select>
+
+        </div>
+
+        <button type="submit" class="btn">
+     Confirmar Reserva
+        </button>
+
+        <p id="mensaje" style="display:none; color:green; margin-top:15px; font-weight:bold;">
+     ✅ Reserva enviada correctamente. Nos pondremos en contacto contigo por correo electrónico.
+        </p>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Hotel Maya Bay</p>
+</footer>
+
+<script>
+
+// Mostrar u ocultar transporte
+const transporte = document.getElementById("transporte");
+const tipoTransporte = document.getElementById("tipoTransporte");
+
+transporte.addEventListener("change", function() {
+
+    if(this.value === "si"){
+        tipoTransporte.style.display = "block";
+    } else {
+        tipoTransporte.style.display = "none";
+    }
+
+});
+
+// Validación del formulario
+const formulario = document.querySelector(".form-reserva");
+const mensaje = document.getElementById("mensaje");
+
+formulario.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const checkin = document.getElementById("checkin").value;
+    const checkout = document.getElementById("checkout").value;
+
+    if(checkin === "" || checkout === ""){
+        alert("Por favor selecciona las fechas.");
+        return;
+    }
+
+    if(new Date(checkout) <= new Date(checkin)){
+        alert("La fecha de Check-Out debe ser posterior al Check-In.");
+        return;
+    }
+
+    mensaje.style.display = "block";
+
+    formulario.reset();
+
+    tipoTransporte.style.display = "none";
+
+});
+</script>
+</body>
+</html>
