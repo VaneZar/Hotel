@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+    <link rel="stylesheet" href="estilos.css">
+<h1>Tienda de Mascotas 🐶</h1>
+
+<nav>
+<a href="Estética.html">Estética</a>
+<a href="pensión.html">Pensión</a>
+<a href="Tienda.html">Tienda</a>
+<a href="citas mdicas.html">Citas Medicas</a>
+</nav>
+ 
+<section class="destacados">
+<article class="card">
+<img src="img/croquetas.png" alt="Croquetas">
+<h3>Croquetas</h3>
+</article>
+<article class="card">
+<img src="img/juguete.jpg" alt="Juguete">
+<h3>Juguete</h3>
+</article>
+<article class="card">
+<img src="img/correa.jpg" alt="Correa">
+<h3>Correa</h3>
+</article>
+<article class="card">
+<img src="img/cama.jpg" alt="Cama">
+<h3>Cama</h3>
+</article>
+</section>
+
+<form>
+<label>Croquetas ($300)</label>
+<input type="number" id="croquetas" value="0">
+
+<label>Juguetes ($80)</label>
+<input type="number" id="juguetes" value="0">
+
+<label>Correas ($120)</label>
+<input type="number" id="correas" value="0">
+
+<label>Camas ($300)</label>
+<input type="number" id="camas" value="0">
+
+<button type="button" onclick="calcularTienda()">Calcular Compra</button>
+<p id="resultadoTienda"></p>
+</form>
+
+<script src="script.js"></script> 

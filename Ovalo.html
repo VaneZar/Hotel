@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lámpara</title>
+    <style>
+        body {
+            background-color: purple;
+            text-align: center;
+            margin-top: 50px;
+            font-family: Arial;
+        }
+
+        #lampara {
+            width: 150px;
+            height: 200px;
+            background-color: blue;
+            border-radius: 80%;
+            margin: auto;
+            transition: 0.5s;
+        }
+
+        .encendida {
+            background-color: yellow !important;
+            box-shadow: 0 0 50px yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Lámpara</h2>
+    
+    <div id="lampara"></div>
+    
+    <br>
+    
+    <button onclick="toggle()">Encender / Apagar</button>
+
+    <script>
+        function toggle() {
+            let lampara = document.getElementById("lampara");
+            lampara.classList.toggle("encendida");
+        }
+    </script>
+
+</body>
+</html>

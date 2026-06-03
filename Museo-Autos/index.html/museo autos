@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Museo de Autos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+<header>
+<h1>Museo de Autos Clásicos</h1>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Inicio</a></li>
+<li><a href="historia.html">Historia</a></li>
+<li><a href="coleccion.html">Colección</a></li>
+<li><a href="eventos.html">Eventos</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+
+</ul>
+</nav>
+
+</header>
+</body>
+
+</html>

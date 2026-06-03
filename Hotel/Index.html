@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Maya Bay</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+        }
+
+        header{
+            background:url('Fondo.jpg') center/cover no-repeat;
+            height:100vh;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+        
+        .hero{
+            background:rgba(0,0,0,0.5);
+            padding:30px;
+            border-radius:10px;
+        }
+
+        .hero h1{
+            font-size:60px;
+            margin-bottom:10px;
+        }
+
+        .hero p{
+            font-size:22px;
+        }
+
+        nav{
+            background:#004d66;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 20px;
+            font-weight:bold;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:30px;
+            color:#004d66;
+        }
+
+        .habitaciones{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 0 10px rgba(0,0,0,.2);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .transporte{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+            gap:50px;
+        }
+
+        .transporte{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            text-align:center;
+        }
+
+        footer{
+            background:#004d66;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#00a8cc;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+            margin-top:15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero">
+            <h1>Hotel Maya Bay</h1>
+            <p>Lujo, comodidad y vistas inolvidables frente al mar.</p>
+            <a href="#Reservación" class="btn">Reservar Ahora</a>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#Sobre Nosotros">Sobre Nosotros</a>
+        <a href="#Habitaciones">Habitaciones</a>
+        <a href="#Transporte">Transporte</a>
+        <a href="#Reservación">Reservas</a>
+    </nav>
+
+    <section id="Sobre Nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p style="text-align:center;">
+            Maya Bay Resort ofrece una experiencia única junto al mar,
+            combinando lujo, naturaleza y comodidad para todos nuestros huéspedes.
+        </p>
+    </section>
+
+    <section id="habitaciones">
+        <h2>Habitaciones</h2>
+
+        <div class="habitaciones">
+
+            <div class="card">
+                <img src="habitacion1.jpg" alt="Habitaciones Estándars">
+                <div class="card-content">
+                    <h3>Habitaciones Estándar</h3>
+                    <p>Ideal para viajeros que buscan comodidad y tranquilidad.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="habitacion2.jpg" alt="Suites Deluxe">
+                <div class="card-content">
+                    <h3>Suites Deluxe</h3>
+                    <p>Espacios amplios con vista panorámica al océano.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="habitacion3.jpg" alt="Suites Premium">
+                <div class="card-content">
+                    <h3>Suites Premium</h3>
+                    <p>La mejor experiencia de lujo para nuestros huéspedes.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="Transporte">
+        <h2>Transporte</h2>
+        <div class="card">
+            <img src="Transportes.jpg" alt="transporte">
+        </div>
+        <div class="card">
+             <img src="Taxi.jpg" alt="transporte">
+        </div>
+    </section>
+
+    <section id="reservas">
+        <h2>Reservaciones</h2>
+
+        <form style="max-width:500px;margin:auto;">
+            <input type="text" placeholder="Nombre Completo"
+                   style="width:100%;padding:10px;margin:10px 0;">
+
+            <input type="email" placeholder="Correo Electrónico"
+                   style="width:100%;padding:10px;margin:10px 0;">
+
+            <input type="date" placeholder="Check-In"
+                   style="width:100%;padding:10px;margin:10px 0;">
+
+            <input type="date" placeholder="Check-Out"
+                   style="width:100%;padding:10px;margin:10px 0;">
+
+            <button class="btn">Enviar Reserva</button>
+        </form>
+    </section>
+
+    <footer id="contacto">
+        <p>📍Playa Maya Bay</p>
+        <p>📞 +52 55 73886630</p>
+        <p>✉ contacto@mayabay.com</p>
+        <p>© 2026 Maya Bay</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+    <link rel="stylesheet" href="estilos.css">
+<h1>Estética Canina 🐶</h1>
+<nav>
+<a href="Estética.html">Estética</a>
+<a href="pensión.html">Pensión</a>
+<a href="Tienda.html">Tienda</a>
+<a href="citas mdicas.html">Citas Medicas</a>
+</nav>
+<main class="fondoe">
+ <form>
+
+<label>Nombre mascota</label>
+<input type="text" id="mascota">
+
+<label>Tamaño</label>
+<select id="tamano">
+<option value="150">Chico</option>
+<option value="200">Mediano</option>
+<option value="250">Grande</option>
+</select>
+<label>
+<input type="checkbox" id="bano"> Baño 
+</label>
+
+<label>
+<input type="checkbox" id="corte"> Corte 
+</label>
+
+<label>
+<input type="checkbox" id="spa"> Spa 
+</label>
+
+
+<button type="button" onclick="calcularEstetica()">Calcular</button>
+
+<p id="resultado"></p>
+
+<script src="script.js"></script>
+</main>

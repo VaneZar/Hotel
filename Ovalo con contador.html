@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang ="es">
+<head>
+<meta charset ="UTF-8">
+<title>Óvalo con cordenadas</title>
+</head>
+<body>
+<h2>Óvalo usando cordenadas</h2>
+<svg width="400" height="300" style="border: 1px solid black;">
+    <!--ovalo-->
+<ellipse
+cx="200"
+cy="150"
+rx="120"
+ry="70"
+fill="lightblue"
+stroke="blue"
+stroke-width="3" />
+</svg>
+<input Type="range" min="50" max="150" value="120" onchange="cambiar(this.value)">
+<SVG width="400" hegth="300">
+<ellipse id="ovalo" cx="200" cy="150" rx="120" ry="70" fill="orange" />
+</svg>
+<script>
+function cambiar(valor){
+document.getElementById("ovalo").set
+Attribute("rx", valor);
+}
+</script>
+</body>
+</html>
